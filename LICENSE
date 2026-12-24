@@ -1,5 +1,14 @@
 SPDX-License-Identifier: MIT
 
+This project — a stdlib-only Python program that draws one flat-bold
+picture of an innocent cat with its paws up beside a knocked-over
+coffee mug — is licensed under the MIT License below. You may use,
+copy, modify and redistribute the code, including commercially,
+provided the copyright and permission notices are kept. The picture
+the program generates is likewise yours to use under the same terms.
+The software is provided without warranty of any kind, as stated in
+full below.
+
 MIT License
 
 Copyright (c) 2026 bmbngn
